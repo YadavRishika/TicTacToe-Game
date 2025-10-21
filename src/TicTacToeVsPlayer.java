@@ -2,12 +2,12 @@ import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
 
-public class TicTacToe extends JFrame implements ActionListener {
+public class TicTacToeVsPlayer extends JFrame implements ActionListener {
     private JButton[][] buttons = new JButton[3][3];
     private boolean playerX = true; // true = X's turn, false = O's turn
     private JLabel statusLabel;
 
-    public TicTacToe() {
+    public TicTacToeVsPlayer() {
         setTitle("Tic Tac Toe");
         setSize(400, 450);
         setDefaultCloseOperation(EXIT_ON_CLOSE);
@@ -113,6 +113,6 @@ public class TicTacToe extends JFrame implements ActionListener {
     }
 
     public static void main(String[] args) {
-        SwingUtilities.invokeLater(() -> new TicTacToe().setVisible(true));
+        SwingUtilities.invokeLater(() -> new TicTacToeVsPlayer().setVisible(true));
     }
 }

@@ -3,14 +3,14 @@ import java.awt.*;
 import java.awt.event.*;
 import java.util.Random;
 
-public class TicTacToeAI extends JFrame implements ActionListener {
+public class TicTacToeVsAI extends JFrame implements ActionListener {
     private JButton[][] buttons = new JButton[3][3];
     private boolean playerTurn = true; // true = Player (X), false = Computer (O)
     private JLabel statusLabel;
     private boolean vsComputer = true;
     private Random rand = new Random();
 
-    public TicTacToeAI() {
+    public TicTacToeVsAI() {
         setTitle("Tic Tac Toe - Player vs AI");
         setSize(400, 450);
         setDefaultCloseOperation(EXIT_ON_CLOSE);
@@ -165,7 +165,7 @@ public class TicTacToeAI extends JFrame implements ActionListener {
     }
 
     public static void main(String[] args) {
-        SwingUtilities.invokeLater(() -> new TicTacToeAI().setVisible(true));
+        SwingUtilities.invokeLater(() -> new TicTacToeVsAI().setVisible(true));
     }
 }
     
